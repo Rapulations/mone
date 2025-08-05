@@ -1,0 +1,27 @@
+body {
+    background-color:rgb(196, 152, 7);
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(209, 195, 149);
+}
+main {
+    display: grid;
+    grid-template-columns: 600px 300px;
+    margin: 120px auto 0 auto;
+    width: 900px;
+    column-gap: 1rem;
+}
+
+main div#foto {
+    
+}
+main div#foto img{
+    width: 100%;
+    ;
+}
+main div#copy {
+   
+}main div#foto a :trasition:{
+
+main div#foto a :hover{
+    outline: 1rem solid black;
+}
